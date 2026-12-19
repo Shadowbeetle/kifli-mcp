@@ -1,0 +1,5 @@
+# Jelszavak, tokenek soha ne kerüljenek a repóba
+.env
+.env.*
+*.secret
+.claude/settings.local.json
